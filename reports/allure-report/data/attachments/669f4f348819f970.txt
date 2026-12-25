@@ -1,0 +1,4 @@
+2026-12-22 13:35:55 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:35:56 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:35:58 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:35:58 ℹ [INFO] Submitted login form

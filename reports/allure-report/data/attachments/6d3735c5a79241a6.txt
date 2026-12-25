@@ -1,0 +1,7 @@
+2026-12-22 13:46:30 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:46:31 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 13:46:34 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 13:46:34 ℹ [INFO] Submitted login form
+2026-12-22 13:46:39 ℹ [INFO] Clicked on: locator('#react-burger-menu-btn')
+2026-12-22 13:46:41 ℹ [INFO] Clicked on: getByRole('button', { name: 'Logout' })
+2026-12-22 13:46:41 ℹ [INFO] Logged out of the application

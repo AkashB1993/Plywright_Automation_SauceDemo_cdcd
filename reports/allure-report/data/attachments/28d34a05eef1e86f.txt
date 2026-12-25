@@ -1,0 +1,11 @@
+2026-12-22 13:39:49 ℹ [INFO] Starting Excel login scenario: Locked out login
+2026-12-22 13:39:55 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-22 13:39:56 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 13:40:17 ✖ [ERROR] Login form submission failed: locator.waitFor: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator('#password') to be visible
+
+    at LoginPage.fill (C:\Users\Akash\Documents\Advance Automation Testing\5_Sep_automation_Testing\Full_Framework_Ranjeet_Kendre\pages\BasePage.js:178:19)
+    at C:\Users\Akash\Documents\Advance Automation Testing\5_Sep_automation_Testing\Full_Framework_Ranjeet_Kendre\pages\LoginPage.js:52:20
+    at LoginPage.login (C:\Users\Akash\Documents\Advance Automation Testing\5_Sep_automation_Testing\Full_Framework_Ranjeet_Kendre\pages\LoginPage.js:50:7)
+    at C:\Users\Akash\Documents\Advance Automation Testing\5_Sep_automation_Testing\Full_Framework_Ranjeet_Kendre\tests\LoginPageTest\loginExcelDataDriver.spec.js:14:5
